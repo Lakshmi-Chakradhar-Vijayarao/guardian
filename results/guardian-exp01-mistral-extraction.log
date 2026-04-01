@@ -1,0 +1,131 @@
+[{"stream_name":"stderr","time":6.26399482,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.264034453,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.264038505,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.264041144,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":6.839953607,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.839982781,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.839987939,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.839992377,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.760320488,"data":"Packages installed OK\n"}
+,{"stream_name":"stderr","time":18.738393044,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":18.738429078,"data":"    Found GPU0 Tesla P100-PCIE-16GB which is of cuda capability 6.0.\n"}
+,{"stream_name":"stderr","time":18.738435196,"data":"    Minimum and Maximum cuda capability supported by this version of PyTorch is\n"}
+,{"stream_name":"stderr","time":18.738440163,"data":"    (7.0) - (12.0)\n"}
+,{"stream_name":"stderr","time":18.738445174,"data":"    \n"}
+,{"stream_name":"stderr","time":18.738449874,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":18.738455353,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":18.738461471,"data":"    Please install PyTorch with a following CUDA\n"}
+,{"stream_name":"stderr","time":18.738466542,"data":"    configurations:  12.6 following instructions at\n"}
+,{"stream_name":"stderr","time":18.738471258,"data":"    https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":18.73847692,"data":"    \n"}
+,{"stream_name":"stderr","time":18.738482246,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":18.738487159,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":18.738492568,"data":"Tesla P100-PCIE-16GB with CUDA capability sm_60 is not compatible with the current PyTorch installation.\n"}
+,{"stream_name":"stderr","time":18.73849778,"data":"The current PyTorch install supports CUDA capabilities sm_70 sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.\n"}
+,{"stream_name":"stderr","time":18.738503512,"data":"If you want to use the Tesla P100-PCIE-16GB GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":18.73851724,"data":"\n"}
+,{"stream_name":"stderr","time":18.738521998,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":18.738527273,"data":"\n"}
+,{"stream_name":"stderr","time":18.738532262,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":18.738537159,"data":"    Found GPU0 Tesla P100-PCIE-16GB which is of cuda capability 6.0.\n"}
+,{"stream_name":"stderr","time":18.738542187,"data":"    Minimum and Maximum cuda capability supported by this version of PyTorch is\n"}
+,{"stream_name":"stderr","time":18.738547157,"data":"    (7.0) - (12.0)\n"}
+,{"stream_name":"stderr","time":18.738551783,"data":"    \n"}
+,{"stream_name":"stderr","time":18.738568442000002,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":18.738572396,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":18.738576231,"data":"    Please install PyTorch with a following CUDA\n"}
+,{"stream_name":"stderr","time":18.738580353,"data":"    configurations:  12.6 following instructions at\n"}
+,{"stream_name":"stderr","time":18.738584997,"data":"    https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":18.738589922,"data":"    \n"}
+,{"stream_name":"stderr","time":18.738595185,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":18.73859971,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":18.738603436,"data":"Tesla P100-PCIE-16GB with CUDA capability sm_60 is not compatible with the current PyTorch installation.\n"}
+,{"stream_name":"stderr","time":18.73860707,"data":"The current PyTorch install supports CUDA capabilities sm_70 sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.\n"}
+,{"stream_name":"stderr","time":18.738610918,"data":"If you want to use the Tesla P100-PCIE-16GB GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":18.738614671,"data":"\n"}
+,{"stream_name":"stderr","time":18.738618143,"data":"  queued_call()\n"}
+,{"stream_name":"stdout","time":27.955736837,"data":"bitsandbytes version: 0.49.2\n"}
+,{"stream_name":"stdout","time":27.970281907,"data":"GPU:  Tesla P100-PCIE-16GB\n"}
+,{"stream_name":"stdout","time":27.970390045,"data":"VRAM: 17.1 GB  (need \u003e= 8 GB for 4-bit Mistral 7B)\n"}
+,{"stream_name":"stdout","time":27.970406555,"data":"\n"}
+,{"stream_name":"stdout","time":27.9704123,"data":"Output root: /kaggle/working\n"}
+,{"stream_name":"stdout","time":27.970417409,"data":"Hidden states → /kaggle/working/results/hidden_states\n"}
+,{"stream_name":"stdout","time":27.970423221,"data":"Logs          → /kaggle/working/results/logs\n"}
+,{"stream_name":"stdout","time":27.970427759,"data":"\n"}
+,{"stream_name":"stdout","time":27.970432034,"data":"Constants: 32 layers, 4096d, max 100 tokens/sample\n"}
+,{"stream_name":"stdout","time":28.033316616,"data":"WARNING: Could not load HF_TOKEN — Connection error trying to communicate with service.\n"}
+,{"stream_name":"stdout","time":28.033340448,"data":"If the model download fails, add HF_TOKEN to Kaggle Secrets.\n"}
+,{"stream_name":"stdout","time":28.033346103,"data":"Proceeding without token...\n"}
+,{"stream_name":"stdout","time":39.077347366,"data":"Model loading functions defined.\n"}
+,{"stream_name":"stdout","time":39.580924633,"data":"Generation utilities defined.\n"}
+,{"stream_name":"stdout","time":41.005343855,"data":"Dataset loading functions defined.\n"}
+,{"stream_name":"stdout","time":41.02660552,"data":"Extraction and recovery functions defined.\n"}
+,{"stream_name":"stdout","time":41.046873662,"data":"Demo bank and LLM label functions defined.\n"}
+,{"stream_name":"stdout","time":41.206012751,"data":"Loading Mistral 7B Instruct v0.2 (4-bit NF4)...\n"}
+,{"stream_name":"stdout","time":41.206043168,"data":"First run: downloads model from HuggingFace (~15 GB).\n"}
+,{"stream_name":"stdout","time":41.206049949,"data":"Subsequent runs: loads from Kaggle cache (~2-3 min).\n"}
+,{"stream_name":"stdout","time":41.206055726,"data":"Loading mistralai/Mistral-7B-Instruct-v0.2...\n"}
+,{"stream_name":"stdout","time":41.206060851,"data":"First run downloads ~15 GB from HuggingFace. Subsequent runs use cache.\n"}
+,{"stream_name":"stderr","time":41.290344419,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":41.290367982,"data":"\n"}
+,{"stream_name":"stderr","time":41.290372459,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":93.846570253,"data":"Error named symbol not found at line 62 in file /src/csrc/ops.cu\n"}
+,{"stream_name":"stderr","time":94.048319318,"data":"Error named symbol not found at line 62 in file /src/csrc/ops.cu\n"}
+,{"stream_name":"stderr","time":94.048365996,"data":"\n"}
+,{"stream_name":"stderr","time":94.048373771,"data":"Error named symbol not found at line 62 in file /src/csrc/ops.cu\n"}
+,{"stream_name":"stderr","time":96.199824778,"data":"Kernel died while waiting for execute reply.\n"}
+,{"stream_name":"stderr","time":96.209300041,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":96.209328232,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nbclient/client.py\", line 949, in async_execute_cell\n"}
+,{"stream_name":"stderr","time":96.210505129,"data":"    exec_reply = await self.task_poll_for_reply\n"}
+,{"stream_name":"stderr","time":96.210539954,"data":"                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.210546333,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nbclient/client.py\", line 730, in _async_poll_for_reply\n"}
+,{"stream_name":"stderr","time":96.210799225,"data":"    msg = await ensure_async(self.kc.shell_channel.get_msg(timeout=new_timeout))\n"}
+,{"stream_name":"stderr","time":96.210853239,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.210874714,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nbclient/util.py\", line 96, in ensure_async\n"}
+,{"stream_name":"stderr","time":96.211423273,"data":"    result = await obj\n"}
+,{"stream_name":"stderr","time":96.211448528,"data":"             ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.211453017,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/channels.py\", line 224, in get_msg\n"}
+,{"stream_name":"stderr","time":96.212400824,"data":"    ready = await self.socket.poll(timeout)\n"}
+,{"stream_name":"stderr","time":96.212416571,"data":"            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.212422153,"data":"asyncio.exceptions.CancelledError\n"}
+,{"stream_name":"stderr","time":96.212427239,"data":"\n"}
+,{"stream_name":"stderr","time":96.212432638,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":96.2124381,"data":"\n"}
+,{"stream_name":"stderr","time":96.212442708,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":96.212520748,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":96.212532834,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 116, in execute_notebook\n"}
+,{"stream_name":"stderr","time":96.213064378,"data":"    nb = papermill_engines.execute_notebook_with_engine(\n"}
+,{"stream_name":"stderr","time":96.2130781,"data":"         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.213084003,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/engines.py\", line 49, in execute_notebook_with_engine\n"}
+,{"stream_name":"stderr","time":96.213809474,"data":"    return self.get_engine(engine_name).execute_notebook(nb, kernel_name, **kwargs)\n"}
+,{"stream_name":"stderr","time":96.213905958,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.213912283,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/engines.py\", line 371, in execute_notebook\n"}
+,{"stream_name":"stderr","time":96.214085019,"data":"    cls.execute_managed_notebook(nb_man, kernel_name, log_output=log_output, **kwargs)\n"}
+,{"stream_name":"stderr","time":96.214094578,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/engines.py\", line 443, in execute_managed_notebook\n"}
+,{"stream_name":"stderr","time":96.214319897,"data":"    return PapermillNotebookClient(nb_man, **final_kwargs).execute()\n"}
+,{"stream_name":"stderr","time":96.214379513,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.214397741,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/clientwrap.py\", line 45, in execute\n"}
+,{"stream_name":"stderr","time":96.214959796,"data":"    self.papermill_execute_cells()\n"}
+,{"stream_name":"stderr","time":96.214971342,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/clientwrap.py\", line 72, in papermill_execute_cells\n"}
+,{"stream_name":"stderr","time":96.215090593,"data":"    self.execute_cell(cell, index)\n"}
+,{"stream_name":"stderr","time":96.215314886,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nbclient/util.py\", line 84, in wrapped\n"}
+,{"stream_name":"stderr","time":96.215332211,"data":"    return just_run(coro(*args, **kwargs))\n"}
+,{"stream_name":"stderr","time":96.215336068,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.215340579,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nbclient/util.py\", line 62, in just_run\n"}
+,{"stream_name":"stderr","time":96.215386466,"data":"    return loop.run_until_complete(coro)\n"}
+,{"stream_name":"stderr","time":96.215401156,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.215405954,"data":"  File \"/usr/lib/python3.12/asyncio/base_events.py\", line 691, in run_until_complete\n"}
+,{"stream_name":"stderr","time":96.215693848,"data":"    return future.result()\n"}
+,{"stream_name":"stderr","time":96.215710681,"data":"           ^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.215715709,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nbclient/client.py\", line 953, in async_execute_cell\n"}
+,{"stream_name":"stderr","time":96.216003077,"data":"    raise DeadKernelError(\"Kernel died\")\n"}
+,{"stream_name":"stderr","time":96.216017164,"data":"nbclient.exceptions.DeadKernelError: Kernel died\n"}
+,{"stream_name":"stderr","time":98.372002434,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":98.372031967,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":98.525959479,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":98.525991066,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":99.476308608,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":99.902989213,"data":"[NbConvertApp] Writing 46392 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":102.380181032,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":102.987472066,"data":"[NbConvertApp] Writing 398653 bytes to __results__.html\n"}
+]

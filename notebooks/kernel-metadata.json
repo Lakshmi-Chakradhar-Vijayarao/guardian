@@ -1,0 +1,13 @@
+{
+  "id": "chakradharvijayarao/guardian-exp01-mistral-extraction",
+  "title": "GUARDIAN Exp01 Mistral Extraction",
+  "code_file": "kaggle_exp01.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["chakradharvijayarao/guardian-tqa-hidden-states"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

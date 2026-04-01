@@ -1,0 +1,12 @@
+# Kaggle T4 install requirements for Exp 01
+# Run: pip install -q -r kaggle_requirements.txt
+#
+# Pre-installed on Kaggle (do NOT reinstall — causes version conflicts):
+#   torch, torchvision, numpy, scipy, scikit-learn, matplotlib, pandas
+#   transformers, datasets, huggingface_hub, tokenizers
+#   accelerate (usually present)
+#
+# Only these need explicit install:
+bitsandbytes>=0.42.0
+rouge-score>=0.1.2
+accelerate>=0.27.0

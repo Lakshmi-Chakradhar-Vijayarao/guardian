@@ -1,0 +1,27 @@
+# Large data files — do not commit to git
+results/hidden_states/*.npz
+results/hidden_states/*_ckpt_*.npz
+demo/faiss_index_data.npz
+
+# Logs can be committed (small JSON files)
+# results/logs/ — tracked
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# OS
+.DS_Store
+.DS_Store?
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Secrets / keys
+.env
+*.key
