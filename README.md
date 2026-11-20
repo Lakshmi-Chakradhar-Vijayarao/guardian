@@ -1,4 +1,7 @@
 # Can Local Geometry Route a 7B Model Away from Its Own Hallucinations?
+
+> **Status note (20 Nov 2026): the false-accept result below is withdrawn.** "False-accept rate: 100% → 0% on OOD shift" holds only because the adaptive policy accepted no queries at all (`RESULTS.md`: "adaptive vacuously satisfies it with 0 accepts"; every zone shows 0 accepts). A 0% false-accept rate with 0 accepts is not a reliability gain. The pre-registered prediction P3 was refuted (Δ = 0.0pp).
+
 ## GUARDIAN — Reliability-Conditioned Adaptive Governance via Local Fisher Separability
 
 **Lakshmi Chakradhar Vijayarao**
@@ -101,7 +104,7 @@ confidence fails, local structure provides the signal.
   a **+28.6pp difference** without any retraining or distribution labels. The geometry itself
   flags unfamiliar queries.
 
-- **False-accept rate: 100% → 0% on OOD shift.** Adaptive thresholds (calibrated to local
+- ~~**False-accept rate: 100% → 0% on OOD shift.**~~ *Withdrawn: the adaptive policy accepted 0 queries (see the status note).* Adaptive thresholds (calibrated to local
   geometry zones) eliminate false accepts on TQA → HaluEval shift, while fixed thresholds pass
   all OOD queries through. P3 (≥5pp reduction) was framed around same-distribution delta (0.0pp
   — REFUTED on that metric) but the OOD behavior validates the adaptive design.
